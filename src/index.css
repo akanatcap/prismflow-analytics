@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* BASE STYLING & CORE COLOR HARMONY */
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc !important; /* Beautiful light subtle gray slate */
+  color: #0f172a !important; /* Deep highly-visible slate for light mode */
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Immersive premium Dark Mode variables and fallback scoping */
+.dark body {
+  background-color: #0D1117 !important; /* Premium pitch midnight */
+  color: #C9D1D9 !important; /* Soft high-legibility off-white */
+}
+
+/* --- LIGHT MODE RULES (DEFAULT) --- */
+
+/* Assure light mode texts are perfectly readable and rich in contrast */
+.text-slate-900, .text-slate-955, .text-slate-950, .text-slate-850 {
+  color: #0f172a !important; /* Extremely high contrast display titles */
+}
+
+.text-slate-800, .text-slate-700, .text-slate-705, .text-slate-750, .text-slate-650 {
+  color: #1e293b !important; /* Excellent visibility text body */
+}
+
+.text-slate-600, .text-slate-500, .text-slate-505, .text-slate-550, .text-slate-400, .text-slate-405 {
+  color: #475569 !important; /* Highly readable secondary labels */
+}
+
+/* Select indicators */
+input[type="text"], 
+input[type="email"], 
+input[type="password"], 
+select, 
+textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+/* --- DARK MODE OVERRIDES (SCOPED SAFELY) --- */
+
+/* Elegant Dark Card & Container Overrides */
+.dark .bg-white {
+  background-color: #161B22 !important;
+}
+
+.dark .bg-slate-50, .dark .bg-slate-50\/50, .dark .bg-slate-50\/40 {
+  background-color: #0D1117 !important;
+}
+
+.dark .bg-slate-100, .dark .bg-slate-100\/50, .dark .bg-slate-100\/80 {
+  background-color: #1C2128 !important;
+}
+
+.dark .bg-slate-200, .dark .bg-slate-909, .dark .bg-slate-905, .dark .bg-slate-900 {
+  background-color: #21262D !important;
+}
+
+.dark .bg-slate-300 {
+  background-color: #30363D !important;
+}
+
+.dark .bg-slate-800, .dark .bg-slate-800\/40 {
+  background-color: #1C2128 !important;
+}
+
+.dark .bg-slate-950 {
+  background-color: #0A0D11 !important;
+}
+
+/* Dark Mode Text Colors with premium vetted contrasts */
+.dark .text-slate-900, .dark .text-slate-905, .dark .text-slate-950, .dark .text-slate-850 {
+  color: #F0F6FC !important; /* Gleaming crystal white */
+}
+
+.dark .text-slate-850 .block, .dark .text-slate-900 .block {
+  color: #F0F6FC !important;
+}
+
+.dark .text-slate-800, .dark .text-slate-700, .dark .text-slate-705, .dark .text-slate-750, .dark .text-slate-650 {
+  color: #C9D1D9 !important; /* Safe soft slate-white */
+}
+
+.dark .text-slate-600, .dark .text-slate-500, .dark .text-slate-505, .dark .text-slate-550, .dark .text-slate-400, .dark .text-slate-405 {
+  color: #8B949E !important; /* Muted contrast grey */
+}
+
+/* Target buttons and active visual highlights in Dark mode */
+.dark button.bg-slate-909, .dark button.bg-slate-905, .dark button.bg-slate-900 {
+  background-color: #21262D !important;
+  border: 1px solid #30363D !important;
+  color: #F0F6FC !important;
+}
+
+.dark button.bg-slate-909:hover, .dark button.bg-slate-905:hover, .dark button.bg-slate-900:hover {
+  background-color: #30363D !important;
+}
+
+/* Safe border lines mapped in dark mode */
+.dark .border-slate-200, 
+.dark .border-slate-100, 
+.dark .border-slate-150, 
+.dark .border-slate-250, 
+.dark .border-slate-300, 
+.dark .border-slate-800,
+.dark .border-slate-100\/60,
+.dark .border-slate-150\/50,
+.dark .border-slate-200\/80 {
+  border-color: #30363D !important;
+}
+
+/* Form inputs styling in Dark mode */
+.dark input[type="text"], 
+.dark input[type="email"], 
+.dark input[type="password"], 
+.dark select, 
+.dark textarea {
+  background-color: #0D1117 !important;
+  color: #F0F6FC !important;
+  border: 1px solid #30363D !important;
+}
+
+.dark input[type="text"]:focus, 
+.dark input[type="email"]:focus, 
+.dark input[type="password"]:focus, 
+.dark select:focus, 
+.dark textarea:focus {
+  border-color: #3B82F6 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1px #3B82F6 !important;
+}
+
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #0D1117;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #30363D;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #8B949E;
+}
+
+/* Extra aesthetic alignments */
+a, nav a {
+  transition: all 0.15s ease-in-out;
+}
+
+.tooltip, .popover, .card-grid-item {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+.dark .tooltip, .dark .popover, .dark .card-grid-item {
+  background-color: #161B22 !important;
+  border-color: #30363D !important;
+  color: #C9D1D9 !important;
+}
+
+/* --- HOVER STATE FIXES (LIGHT MODE) --- */
+/* Stop hover:bg-slate-50 rendering as pure white on action buttons */
+button.hover-subtle:hover {
+  background-color: #e2e8f0 !important; /* slate-200 - clearly visible */
+}
+
+/* Quick-launch homepage cards */
+.quick-launch-card { transition: all 0.15s ease; }
+.quick-launch-card:hover {
+  background-color: #f1f5f9 !important;
+  border-color: #94a3b8 !important;
+}
+
+/* --- COLOR WHEEL INPUT STYLING --- */
+input[type="color"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 36px;
+  height: 36px;
+  border: 2px solid #e2e8f0;
+  border-radius: 50%;
+  padding: 2px;
+  cursor: pointer;
+  background: #fff;
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.1s ease;
+}
+input[type="color"]:hover { transform: scale(1.1); border-color: #6366f1; }
+input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; border: none; border-radius: 50%; }
+input[type="color"]::-webkit-color-swatch { border: none; border-radius: 50%; }
+
+.dark input[type="color"] {
+  border-color: #30363D;
+  background: #161B22;
+}
+
+/* Dark mode button hover override */
+.dark button:hover:not([class*="bg-indigo"]):not([class*="bg-slate-9"]):not([class*="bg-rose"]) {
+  background-color: #21262D !important;
+}
+

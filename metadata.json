@@ -1,0 +1,6 @@
+{
+  "name": "PrismFlow Analytics",
+  "description": "Visual low-code workspace for Python-based data visualization and interactive dashboard creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
